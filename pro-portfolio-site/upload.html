@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProFolio · Upload Images</title>
+  <meta name="description" content="Modern portfolio/business site template with gallery, animations, and uploads.">
+  <link rel="preload" href="css/styles.css" as="style">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="container nav" aria-label="Primary">
+    <a class="brand" href="index.html">⚡ ProFolio</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">☰</button>
+    <ul id="nav-menu" class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Projects</a></li>
+      <li><a href="upload.html">Upload</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="container">
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li aria-current="page">Upload</li>
+  </ol>
+</nav>
+<h1 class="reveal">Upload Images</h1>
+<p class="muted reveal">Choose images to temporarily populate slots. Your selections are saved in your browser (localStorage). Great for quick mockups. Note: browsers limit storage size.</p>
+<div class="toolbar reveal">
+  <label class="btn">
+    <input id="bulk-input" type="file" accept="image/*" multiple hidden>
+    Bulk Add Images
+  </label>
+  <button id="save-all" class="btn btn-ghost">Save All</button>
+  <button id="clear-all" class="btn btn-ghost">Clear All</button>
+</div>
+<div id="upload-grid" class="grid reveal">
+
+<figure class="card upload-card" data-slot="slot-1">
+  <img src="assets/images/placeholder-1.jpg" alt="Upload slot 1">
+  <figcaption>Slot 1</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+<figure class="card upload-card" data-slot="slot-2">
+  <img src="assets/images/placeholder-2.jpg" alt="Upload slot 2">
+  <figcaption>Slot 2</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+<figure class="card upload-card" data-slot="slot-3">
+  <img src="assets/images/placeholder-3.jpg" alt="Upload slot 3">
+  <figcaption>Slot 3</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+<figure class="card upload-card" data-slot="slot-4">
+  <img src="assets/images/placeholder-4.jpg" alt="Upload slot 4">
+  <figcaption>Slot 4</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+<figure class="card upload-card" data-slot="slot-5">
+  <img src="assets/images/placeholder-5.jpg" alt="Upload slot 5">
+  <figcaption>Slot 5</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+<figure class="card upload-card" data-slot="slot-6">
+  <img src="assets/images/placeholder-6.jpg" alt="Upload slot 6">
+  <figcaption>Slot 6</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+<figure class="card upload-card" data-slot="slot-7">
+  <img src="assets/images/placeholder-7.jpg" alt="Upload slot 7">
+  <figcaption>Slot 7</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+<figure class="card upload-card" data-slot="slot-8">
+  <img src="assets/images/placeholder-8.jpg" alt="Upload slot 8">
+  <figcaption>Slot 8</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+<figure class="card upload-card" data-slot="slot-9">
+  <img src="assets/images/placeholder-9.jpg" alt="Upload slot 9">
+  <figcaption>Slot 9</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+<figure class="card upload-card" data-slot="slot-10">
+  <img src="assets/images/placeholder-10.jpg" alt="Upload slot 10">
+  <figcaption>Slot 10</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+<figure class="card upload-card" data-slot="slot-11">
+  <img src="assets/images/placeholder-11.jpg" alt="Upload slot 11">
+  <figcaption>Slot 11</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+<figure class="card upload-card" data-slot="slot-12">
+  <img src="assets/images/placeholder-12.jpg" alt="Upload slot 12">
+  <figcaption>Slot 12</figcaption>
+  <div class="upload-actions">
+    <label class="btn small">
+      <input type="file" accept="image/*" hidden>
+      Choose Image
+    </label>
+    <button class="btn small btn-ghost clear">Clear</button>
+  </div>
+</figure>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 ProFolio — Replace placeholders with your work. Built with HTML, CSS & JS.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

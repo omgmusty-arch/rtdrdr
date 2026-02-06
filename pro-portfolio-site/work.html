@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProFolio · Projects</title>
+  <meta name="description" content="Modern portfolio/business site template with gallery, animations, and uploads.">
+  <link rel="preload" href="css/styles.css" as="style">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="container nav" aria-label="Primary">
+    <a class="brand" href="index.html">⚡ ProFolio</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">☰</button>
+    <ul id="nav-menu" class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Projects</a></li>
+      <li><a href="upload.html">Upload</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="container">
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li aria-current="page">Projects</li>
+  </ol>
+</nav>
+<h1 class="reveal">Projects</h1>
+<p class="muted reveal">Filter by type and click to view in a lightbox.</p>
+<div class="filters reveal" role="toolbar" aria-label="Filter projects">
+  <button class="chip active" data-filter="all">All</button>
+  <button class="chip" data-filter="branding">Branding</button>
+  <button class="chip" data-filter="web">Web</button>
+  <button class="chip" data-filter="photo">Photography</button>
+</div>
+<div class="grid gallery reveal">
+<figure class="card" data-category="branding"><img src="assets/images/placeholder-1.jpg" alt="Project 1 (branding)"><figcaption>Project 1 — Branding</figcaption></figure><figure class="card" data-category="web"><img src="assets/images/placeholder-2.jpg" alt="Project 2 (web)"><figcaption>Project 2 — Web</figcaption></figure><figure class="card" data-category="photo"><img src="assets/images/placeholder-3.jpg" alt="Project 3 (photo)"><figcaption>Project 3 — Photo</figcaption></figure><figure class="card" data-category="branding"><img src="assets/images/placeholder-4.jpg" alt="Project 4 (branding)"><figcaption>Project 4 — Branding</figcaption></figure><figure class="card" data-category="web"><img src="assets/images/placeholder-5.jpg" alt="Project 5 (web)"><figcaption>Project 5 — Web</figcaption></figure><figure class="card" data-category="photo"><img src="assets/images/placeholder-6.jpg" alt="Project 6 (photo)"><figcaption>Project 6 — Photo</figcaption></figure><figure class="card" data-category="branding"><img src="assets/images/placeholder-7.jpg" alt="Project 7 (branding)"><figcaption>Project 7 — Branding</figcaption></figure><figure class="card" data-category="web"><img src="assets/images/placeholder-8.jpg" alt="Project 8 (web)"><figcaption>Project 8 — Web</figcaption></figure><figure class="card" data-category="photo"><img src="assets/images/placeholder-9.jpg" alt="Project 9 (photo)"><figcaption>Project 9 — Photo</figcaption></figure><figure class="card" data-category="branding"><img src="assets/images/placeholder-10.jpg" alt="Project 10 (branding)"><figcaption>Project 10 — Branding</figcaption></figure><figure class="card" data-category="web"><img src="assets/images/placeholder-11.jpg" alt="Project 11 (web)"><figcaption>Project 11 — Web</figcaption></figure><figure class="card" data-category="photo"><img src="assets/images/placeholder-12.jpg" alt="Project 12 (photo)"><figcaption>Project 12 — Photo</figcaption></figure>
+</div>
+<div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+  <button class="lightbox-close" aria-label="Close">×</button>
+  <button class="lightbox-prev" aria-label="Previous image">‹</button>
+  <figure class="lightbox-figure">
+    <img id="lightbox-img" alt="Expanded view">
+    <figcaption id="lightbox-caption"></figcaption>
+  </figure>
+  <button class="lightbox-next" aria-label="Next image">›</button>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 ProFolio — Replace placeholders with your work. Built with HTML, CSS & JS.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

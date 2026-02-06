@@ -1,0 +1,73 @@
+:root{
+  --bg:#0b0e14; --panel:#121826; --text:#e7ecf3; --muted:#9aa4b2;
+  --brand:#6ea8fe; --brand-2:#a56bff; --border:#1e2638; --ok:#2ecc71; --warn:#f1c40f; --err:#e74c3c;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial}
+img{max-width:100%;display:block;height:auto}
+.container{width:min(1100px,92%);margin-inline:auto}
+.muted{color:var(--muted)}
+
+.site-header{position:sticky;top:0;background:rgba(11,14,20,.7);backdrop-filter:saturate(120%) blur(10px);border-bottom:1px solid var(--border);z-index:50}
+.nav{display:flex;align-items:center;gap:1rem;padding:0.75rem 0}
+.brand{font-weight:800;color:var(--text);text-decoration:none;font-size:1.2rem}
+.nav-toggle{display:none;background:none;border:1px solid var(--border);color:var(--text);font-size:1.1rem;border-radius:.5rem;padding:.25rem .5rem;margin-left:auto}
+.nav-menu{list-style:none;display:flex;gap:.5rem;margin:0 0 0 auto;padding:0}
+.nav-menu a{color:var(--text);text-decoration:none;padding:.5rem .75rem;border-radius:.5rem}
+.nav-menu a:hover{background:var(--panel)}
+
+.hero{padding:5rem 0 3rem;text-align:center;background:radial-gradient(1200px 600px at 50% -200px, rgba(110,168,254,.25), transparent)}
+.hero .lead{max-width:70ch;margin:0 auto;color:var(--muted)}
+.cta{margin-top:1rem;display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;padding:.7rem 1rem;border-radius:.6rem;text-decoration:none;font-weight:700;border:none;cursor:pointer}
+.btn-ghost{background:transparent;border:1px solid var(--border);color:var(--text)}
+.btn.small{padding:.4rem .6rem;font-weight:600;font-size:.9rem}
+
+.section{margin:2rem 0}
+.grid{--min:240px;display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--min),1fr));gap:1rem;margin:1rem 0 2rem}
+.grid-2{--min:320px}
+.grid-3{--min:280px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:.8rem;overflow:hidden;box-shadow:0 0 0 0 rgba(0,0,0,.2);transition:transform .25s ease, box-shadow .25s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}
+.card img{aspect-ratio:4/3;object-fit:cover;transition:transform .25s ease}
+.card:hover img{transform:scale(1.03)}
+.card figcaption{padding:.6rem .8rem;color:var(--muted);font-size:.95rem}
+
+.breadcrumbs ol{list-style:none;display:flex;gap:.5rem;padding:0;margin:1rem 0}
+.breadcrumbs a{color:var(--brand);text-decoration:none}
+
+.site-footer{border-top:1px solid var(--border);margin-top:2rem}
+.site-footer p{color:var(--muted)}
+
+/* Chips (filters) */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.5rem}
+.chip{border:1px solid var(--border);background:var(--panel);color:var(--text);padding:.35rem .6rem;border-radius:999px;cursor:pointer}
+.chip.active{background:linear-gradient(90deg,var(--brand),var(--brand-2));border-color:transparent}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;padding:2rem;z-index:100}
+.lightbox[aria-hidden="false"]{display:flex}
+.lightbox-figure{max-width:min(96vw,1100px);max-height:86vh;margin:0;position:relative}
+.lightbox-figure img{width:100%;height:auto}
+.lightbox-close,.lightbox-prev,.lightbox-next{position:absolute;top:1rem;background:rgba(23,26,33,.9);border:1px solid var(--border);color:var(--text);padding:.4rem .7rem;border-radius:.5rem;cursor:pointer}
+.lightbox-close{right:1rem}
+.lightbox-prev{left:1rem;top:50%;transform:translateY(-50%)}
+.lightbox-next{right:1rem;top:50%;transform:translateY(-50%)}
+#lightbox-caption{text-align:center;color:var(--muted);margin-top:.5rem}
+
+/* Upload page */
+.upload-actions{display:flex;gap:.5rem;align-items:center;padding:.6rem .8rem}
+.form{display:grid;gap:.8rem;padding:1rem}
+.form input,.form textarea{width:100%;background:#0f1422;color:var(--text);border:1px solid var(--border);border-radius:.5rem;padding:.6rem}
+
+/* Reveal animations */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Mobile nav */
+@media (max-width: 760px){
+  .nav-toggle{display:block}
+  .nav-menu{display:none;flex-direction:column;background:var(--panel);position:absolute;right:4%;top:3.2rem;border:1px solid var(--border);padding:.5rem;border-radius:.6rem}
+  .nav-menu.open{display:flex}
+}

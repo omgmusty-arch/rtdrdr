@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProFolio · Contact</title>
+  <meta name="description" content="Modern portfolio/business site template with gallery, animations, and uploads.">
+  <link rel="preload" href="css/styles.css" as="style">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="container nav" aria-label="Primary">
+    <a class="brand" href="index.html">⚡ ProFolio</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">☰</button>
+    <ul id="nav-menu" class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Projects</a></li>
+      <li><a href="upload.html">Upload</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main class="container">
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li aria-current="page">Contact</li>
+  </ol>
+</nav>
+<h1 class="reveal">Contact</h1>
+<p class="muted reveal">Have a project in mind? Let's talk.</p>
+<form class="card form reveal" onsubmit="event.preventDefault(); alert('Thanks! This demo does not send emails.');">
+  <label> Name<input type="text" required placeholder="Jane Doe"></label>
+  <label> Email<input type="email" required placeholder="you@example.com"></label>
+  <label> Message<textarea rows="5" required placeholder="Tell us about your project…"></textarea></label>
+  <button class="btn" type="submit">Send</button>
+</form>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 ProFolio — Replace placeholders with your work. Built with HTML, CSS & JS.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
